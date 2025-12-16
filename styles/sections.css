@@ -11,7 +11,7 @@
         border-radius: 4px;
         overflow: hidden; /* Garante que o conteúdo não ultrapasse os limites do cartão */
         
-        &::before {                   /* o  & comercial substituir a digitação dessa forma .CARD::BEFORE*/
+        &::before {                   /* o  & comercial substituir a digitação dessa forma .CARD::BEFORE usado por exemplo quando for colocado um gradiente sobre a imagem.*/
             content: "";
             position: absolute;
             inset: 0;
@@ -22,11 +22,19 @@
                 #020617 100%
 
             );
-
-        
-
+      
         }
-    
+
+        figcaption {
+           position: absolute;
+           bottom: 0;
+           padding: 24px;
+
+           h2 {
+            margin-top: 8px;
+           }
+
+        }     
 }
 
 }
